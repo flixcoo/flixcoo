@@ -22,30 +22,30 @@
 
 ## Coding Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C256%20hrs%2057%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C260%20hrs%2037%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-184%20hrs%209%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-187%20hrs%204%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.29%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.75%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2603 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.91 % 
-🌆 Daytime                9260 commits        █████████░░░░░░░░░░░░░░░░   35.26 % 
-🌃 Evening                12261 commits       ████████████░░░░░░░░░░░░░   46.69 % 
-🌙 Night                  2138 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 % 
+🌞 Morning                2811 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
+🌆 Daytime                9951 commits        █████████░░░░░░░░░░░░░░░░   35.24 % 
+🌃 Evening                13176 commits       ████████████░░░░░░░░░░░░░   46.66 % 
+🌙 Night                  2303 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   3899 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
-Tuesday                  3261 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
-Wednesday                4387 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.70 % 
-Thursday                 3462 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.18 % 
-Friday                   3507 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
-Saturday                 3753 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
-Sunday                   3993 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
+Monday                   4180 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
+Tuesday                  3486 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
+Wednesday                4736 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.77 % 
+Thursday                 3711 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
+Friday                   3766 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
+Saturday                 4063 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
+Sunday                   4299 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.22 % 
 ```
 
 
@@ -55,44 +55,44 @@ Sunday                   3993 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-C++                      5 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   27.48 % 
-TypeScript               4 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   20.52 % 
-Vue                      3 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.88 % 
-Dart                     1 hr 35 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
-PHP                      1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
+C++                      5 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   29.50 % 
+TypeScript               3 hrs 58 mins       █████░░░░░░░░░░░░░░░░░░░░   21.61 % 
+Vue                      2 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
+Dart                     1 hr 35 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
+PHP                      1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.71 % 
 
 🔥 Editors: 
-Claude Code              16 hrs 21 mins      █████████████████████░░░░   82.98 % 
-IntelliJ IDEA            1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
-WebStorm                 56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.77 % 
-PhpStorm                 34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
+Claude Code              15 hrs 43 mins      █████████████████████░░░░   85.66 % 
+IntelliJ IDEA            1 hr 50 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
+WebStorm                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
+PhpStorm                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 
 💻 Operating System: 
-Mac                      19 hrs 42 mins      █████████████████████████   100.00 % 
+Mac                      18 hrs 21 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 8 mins (87.0%)
+⏱ AI Coding Time: 16 hrs 21 mins (89.04%)
 
-✍️ 3,903 lines written by AI, 604 lines written by hand (86.6% AI-written)
+✍️ 3,891 lines written by AI, 252 lines written by hand (93.92% AI-written)
 
-🔤 3,161,713 Input Tokens, 1,024,041 Output Tokens
+🔤 3,023,127 Input Tokens, 1,001,591 Output Tokens
 
-💵 $102.41 Estimated AI Cost This Week
+💵 $100.83 Estimated AI Cost This Week
 
-🧠 22 AI Sessions, 262 AI Prompts
+🧠 18 AI Sessions, 245 AI Prompts
 
-Opus                     5,268 lines         █████████████████████████   100.00 % 
+Opus                     5,247 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 86.6% of written lines came from AI
-📝 Concise Prompter — average 405 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🚀 High AI Trust — 14.6% of changed lines were hand-edited
+🤖 AI-Driven — 93.92% of written lines came from AI
+📝 Concise Prompter — average 425 characters per prompt
+🔁 Iterative Prompter — average 14 prompts per session
+🚀 High AI Trust — 7.87% of changed lines were hand-edited
 ```
 
 
- Last Updated on 16/12/2026 00:55:17 UTC
+ Last Updated on 16/12/2026 15:47:18 UTC
 <!--END_SECTION:waka-->
