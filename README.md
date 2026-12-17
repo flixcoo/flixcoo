@@ -55,44 +55,44 @@ Sunday                   4299 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-C++                      5 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   29.50 % 
-TypeScript               3 hrs 58 mins       █████░░░░░░░░░░░░░░░░░░░░   21.61 % 
-Vue                      2 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
-Dart                     1 hr 35 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
-PHP                      1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.71 % 
+C++                      5 hrs 25 mins       ██████░░░░░░░░░░░░░░░░░░░   25.85 % 
+TypeScript               4 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   21.06 % 
+Vue                      3 hrs 51 mins       █████░░░░░░░░░░░░░░░░░░░░   18.38 % 
+Dart                     1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.55 % 
+PHP                      1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
 
 🔥 Editors: 
-Claude Code              15 hrs 43 mins      █████████████████████░░░░   85.66 % 
-IntelliJ IDEA            1 hr 50 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
-WebStorm                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
-PhpStorm                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
+Claude Code              18 hrs 6 mins       ██████████████████████░░░   86.42 % 
+IntelliJ IDEA            2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
+WebStorm                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
+PhpStorm                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
 
 💻 Operating System: 
-Mac                      18 hrs 21 mins      █████████████████████████   100.00 % 
+Mac                      20 hrs 57 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 21 mins (89.04%)
+⏱ AI Coding Time: 18 hrs 49 mins (89.79%)
 
-✍️ 3,891 lines written by AI, 252 lines written by hand (93.92% AI-written)
+✍️ 4,857 lines written by AI, 254 lines written by hand (95.03% AI-written)
 
-🔤 3,023,127 Input Tokens, 1,001,591 Output Tokens
+🔤 3,758,090 Input Tokens, 1,266,969 Output Tokens
 
-💵 $100.83 Estimated AI Cost This Week
+💵 $130.58 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 245 AI Prompts
+🧠 20 AI Sessions, 276 AI Prompts
 
-Opus                     5,247 lines         █████████████████████████   100.00 % 
+Opus                     6,252 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.92% of written lines came from AI
-📝 Concise Prompter — average 425 characters per prompt
+🤖 AI-Driven — 95.03% of written lines came from AI
+📝 Concise Prompter — average 491 characters per prompt
 🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 7.87% of changed lines were hand-edited
+🚀 High AI Trust — 6.83% of changed lines were hand-edited
 ```
 
 
- Last Updated on 16/12/2026 15:47:18 UTC
+ Last Updated on 17/12/2026 11:24:05 UTC
 <!--END_SECTION:waka-->
