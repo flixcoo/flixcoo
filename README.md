@@ -22,30 +22,30 @@
 
 ## Coding Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C278%20hrs%2033%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C282%20hrs%209%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-197%20hrs%2050%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-199%20hrs%2018%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-14.14%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                3464 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.03 % 
-🌆 Daytime                12124 commits       █████████░░░░░░░░░░░░░░░░   35.09 % 
-🌃 Evening                16145 commits       ████████████░░░░░░░░░░░░░   46.73 % 
+🌞 Morning                3464 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.04 % 
+🌆 Daytime                12115 commits       █████████░░░░░░░░░░░░░░░░   35.10 % 
+🌃 Evening                16121 commits       ████████████░░░░░░░░░░░░░   46.71 % 
 🌙 Night                  2814 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   5086 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
-Tuesday                  4207 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
-Wednesday                5793 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.77 % 
-Thursday                 4471 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.94 % 
-Friday                   4648 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
-Saturday                 5102 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.77 % 
-Sunday                   5240 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
+Monday                   5083 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.73 % 
+Tuesday                  4184 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
+Wednesday                5790 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
+Thursday                 4468 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.95 % 
+Friday                   4647 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
+Saturday                 5102 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
+Sunday                   5240 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
 ```
 
 
@@ -55,26 +55,25 @@ Sunday                   5240 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-Dart                     10 hrs 59 mins      ████████████░░░░░░░░░░░░░   49.47 % 
-TypeScript               2 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
-Vue                      2 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
+Dart                     10 hrs 59 mins      ████████████░░░░░░░░░░░░░   49.50 % 
+TypeScript               2 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
+Vue                      2 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.89 % 
 Application Resource Bund1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.10 % 
 PHP                      1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.77 % 
 
 🔥 Editors: 
-IntelliJ IDEA            14 hrs 40 mins      █████████████████░░░░░░░░   66.08 % 
-Claude Code              7 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   33.79 % 
+IntelliJ IDEA            14 hrs 40 mins      █████████████████░░░░░░░░   66.12 % 
+Claude Code              7 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   33.81 % 
 PhpStorm                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
-WebStorm                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 💻 Operating System: 
-Mac                      22 hrs 12 mins      █████████████████████████   100.00 % 
+Mac                      22 hrs 11 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 13 mins (55.09%)
+⏱ AI Coding Time: 12 hrs 13 mins (55.12%)
 
 ✍️ 3,449 lines written by AI, 848 lines written by hand (80.27% AI-written)
 
@@ -94,5 +93,5 @@ Opus                     5,061 lines         ███████████�
 ```
 
 
- Last Updated on 22/12/2026 12:20:53 UTC
+ Last Updated on 23/12/2026 12:00:33 UTC
 <!--END_SECTION:waka-->
